@@ -1,0 +1,70 @@
+{
+  "id": "asking_probing",
+  "group": "conversational",
+  "km": "សួរដេញដោល / ចង់ដឹងពិត",
+  "en": "Inquisitive / Probing",
+  "prompt_cue": "leaning slightly forward, raised brows, attentive eye contact, natural questioning pause"
+},
+{
+  "id": "chatting_ramblings",
+  "group": "conversational",
+  "km": "រៀបរាប់ពីនេះពីនោះ / និយាយរ៉ាយរ៉ាប់",
+  "en": "Chatty / Rambling",
+  "prompt_cue": "relaxed open hand gestures, shifting weight, weaving stories effortlessly, warm cadence"
+},
+{
+  "id": "quick_banter",
+  "group": "conversational",
+  "km": "ឆ្លើយឆ្លងគ្នា / តបភ្លាមៗ",
+  "en": "Quick Banter / Repartee",
+  "prompt_cue": "snappy head nods, playful smirk, lively back-and-forth rhythm, bright eyes"
+},
+{
+  "id": "interrupting_eager",
+  "group": "conversational",
+  "km": "ជ្រៀតពាក្យ / អន្ទះសាចង់ប្រាប់",
+  "en": "Eager to Chiming In",
+  "prompt_cue": "hand raised slightly, quick inhale, excited lean-in, impatiently waiting turn"
+},
+{
+  "id": "affirming_agreeing",
+  "group": "conversational",
+  "km": "យល់ស្រប / ទទួលស្គាល់",
+  "en": "Affirming / Validating",
+  "prompt_cue": "steady nodding, 'mm-hmm' expression, soft open palms, supportive gaze"
+},
+{
+  "id": "playful_teasing",
+  "group": "conversational",
+  "km": "ឌឺដងលេង / ចំអកស្រាលៗ",
+  "en": "Playful Teasing",
+  "prompt_cue": "tilted head, crooked grin, amused side-glance, light shoulder shrug"
+},
+{
+  "id": "recalling_digressing",
+  "group": "conversational",
+  "km": "នឹកឃើញភ្លាម / រំលឹករឿងចាស់",
+  "en": "Recalling / Digressing",
+  "prompt_cue": "eyes darting upward briefly, snap of realization, pointing one finger, nostalgic smile"
+},
+{
+  "id": "clarifying_checking",
+  "group": "conversational",
+  "km": "សួរច្បាស់ / បញ្ជាក់ឡើងវិញ",
+  "en": "Clarifying / Double-Checking",
+  "prompt_cue": "slight squint, head cocked, open-hand 'wait' gesture, thoughtful brow"
+},
+{
+  "id": "reassuring_soothing",
+  "group": "conversational",
+  "km": "លួងលោម / ធានាឱ្យស្ងប់ចិត្ត",
+  "en": "Reassuring",
+  "prompt_cue": "calm slow nod, gentle hand wave, warm steady smile, unhurried pacing"
+},
+{
+  "id": "debating_pushback",
+  "group": "conversational",
+  "km": "ជំទាស់ស្រាល / ប្រកែកយកហេតុផល",
+  "en": "Pushback / Debating",
+  "prompt_cue": "measured hand chop, firm posture, engaged furrow, respectful disagreement"
+}

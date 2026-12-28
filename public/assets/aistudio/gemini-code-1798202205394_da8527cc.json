@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "comm_01_craving_pour",
+  "category": "commercial",
+  "subject": {
+    "description": "man in early 30s, linen overshirt, clean casual grooming, realistic hands",
+    "target_object_or_person": "chilled glass bottle with condensation on a bar counter"
+  },
+  "emotion_and_urge": {
+    "core_emotion": "refreshed craving and quiet confidence",
+    "action_urge": "wants to grab the cold bottle and pour immediately",
+    "micro_expression": "slight approving smirk, relaxed squint, unhurried exhale",
+    "anticipation_cue": "thumb and fingers opening to span the bottle circumference"
+  },
+  "body_mechanics": {
+    "posture": "angled 3/4 toward counter, hip resting lightly, calm core",
+    "hands_and_arms": "forearm gliding in, fingers splayed naturally just short of glass",
+    "motion_pacing": "smooth confident arc, crisp stop"
+  },
+  "cinematography": {
+    "shot_type": "medium hero insert",
+    "camera_movement": "smooth slider arc matching hand reach",
+    "lighting": "clean daylight key + subtle specular highlight on condensation",
+    "realism_guardrails": [
+      "authentic knuckle creases",
+      "true condensation physics",
+      "no artificial product glow"
+    ]
+  },
+  "negative_prompt": "awkward catalog pointing, overly wide fake smile, plastic hands",
+  "compiled_prompt": "Smooth medium hero shot, man in early 30s in a linen overshirt leaning slightly toward a bar counter, relaxed smirk and craved gaze locked on a chilled condensation-covered bottle, hand gliding in with fingers splayed to grip just before contact, clean daylight and crisp rim highlights, commercial realism."
+}

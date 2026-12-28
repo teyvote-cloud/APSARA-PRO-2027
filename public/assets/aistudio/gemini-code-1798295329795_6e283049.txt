@@ -1,0 +1,6 @@
+EQUIPMENT AUTO-MAPPER:
+- Earthworks / Roads / Yard grading: excavator, bulldozer, compactor, dump_truck
+- Foundation / House structure: concrete_mixer, rebar_bender, scaffolding, crane, laser_level
+- Fence / Gate / Masonry: trowel, mortar_pan, brick_cutter, welding_torch
+- Garden / Vegetable / Fruit trees: shovel, hoe, wheelbarrow, pruning_shears, drip_irrigation_kit, trellis_poles
+If site_mode == "completed_estate", automatically hide heavy machinery and keep only maintenance/gardening tools in storage/shed.

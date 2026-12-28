@@ -1,0 +1,44 @@
+{
+  "emotions": [
+    { "id": "joy_happy", "group": "positive", "km": "សប្បាយរីករាយ", "en": "Joy / Happy" },
+    { "id": "excited", "group": "positive", "km": "រំភើប", "en": "Excited" },
+    { "id": "proud", "group": "positive", "km": "មោទនភាព", "en": "Proud" },
+    { "id": "confident", "group": "positive", "km": "ជឿជាក់", "en": "Confident" },
+    { "id": "calm_peaceful", "group": "positive", "km": "ស្ងប់ស្ងាត់ / ជ្រះថ្លា", "en": "Calm / Peaceful" },
+    { "id": "grateful", "group": "positive", "km": "អរគុណ / ដឹងគុណ", "en": "Grateful" },
+    { "id": "loving_affectionate", "group": "positive", "km": "ក្តីស្រឡាញ់ / កក់ក្តៅ", "en": "Loving / Affectionate" },
+    { "id": "hopeful", "group": "positive", "km": "សង្ឃឹម", "en": "Hopeful" },
+    { "id": "playful_amused", "group": "positive", "km": "កំប្លែង / លេងសើច", "en": "Playful / Amused" },
+    { "id": "curious", "group": "positive", "km": "ឆ្ងល់ / ចង់ដឹង", "en": "Curious" },
+
+    { "id": "sad", "group": "negative", "km": "សោកសៅ", "en": "Sad" },
+    { "id": "angry", "group": "negative", "km": "កំហឹង / ខឹង", "en": "Angry" },
+    { "id": "scared_fearful", "group": "negative", "km": "ភ័យខ្លាច", "en": "Scared / Fearful" },
+    { "id": "disgusted", "group": "negative", "km": "ខ្ពើមរអើម", "en": "Disgusted" },
+    { "id": "hopeless", "group": "negative", "km": "អស់សង្ឃឹម", "en": "Hopeless" },
+    { "id": "lonely", "group": "negative", "km": "ឯកោ", "en": "Lonely" },
+    { "id": "disappointed", "group": "negative", "km": "ខកចិត្ត", "en": "Disappointed" },
+    { "id": "jealous_envious", "group": "negative", "km": "ច្រណែន / ប្រច័ណ្ឌ", "en": "Jealous / Envious" },
+    { "id": "hate_resentful", "group": "negative", "km": "ស្អប់", "en": "Hate / Resentful" },
+    { "id": "bored", "group": "negative", "km": "អផ្សុក / ធុញទ្រាន់", "en": "Bored" },
+
+    { "id": "surprised", "group": "reactive", "km": "ភ្ញាក់ផ្អើល", "en": "Surprised" },
+    { "id": "shocked", "group": "reactive", "km": "តក់ស្លុត", "en": "Shocked" },
+    { "id": "anxious_worried", "group": "reactive", "km": "បារម្ភ / ថប់បារម្ភ", "en": "Anxious / Worried" },
+    { "id": "stressed", "group": "reactive", "km": "តានតឹង / ស្ត្រេស", "en": "Stressed" },
+    { "id": "confused", "group": "reactive", "km": "ភាន់ច្រឡំ", "en": "Confused" },
+    { "id": "impatient_eager", "group": "reactive", "km": "ប្រញាប់ប្រញាល់ / អន្ទះសា", "en": "Impatient / Eager" },
+    { "id": "alert_cautious", "group": "reactive", "km": "ប្រុងប្រយ័ត្ន", "en": "Alert / Cautious" },
+
+    { "id": "shy_bashful", "group": "social", "km": "អៀនខ្មាស", "en": "Shy / Bashful" },
+    { "id": "embarrassed", "group": "social", "km": "ខ្មាសគេ", "en": "Embarrassed" },
+    { "id": "guilty", "group": "social", "km": "មានកំហុស", "en": "Guilty" },
+    { "id": "regretful", "group": "social", "km": "វិប្បដិសារី / ស្តាយក្រោយ", "en": "Regretful" },
+    { "id": "sympathetic_compassionate", "group": "social", "km": "អាណិតអាសូរ", "en": "Sympathetic / Compassionate" },
+    { "id": "nostalgic", "group": "social", "km": "នឹករលឹក", "en": "Nostalgic / Missing someone" },
+    { "id": "suspicious_doubtful", "group": "social", "km": "មន្ទិលសង្ស័យ", "en": "Suspicious / Doubtful" },
+    { "id": "determined", "group": "social", "km": "តាំងចិត្ត / ម៉ឺងម៉ាត់", "en": "Determined" },
+    { "id": "patient", "group": "social", "km": "អត់ធ្មត់", "en": "Patient" },
+    { "id": "exhausted_tired", "group": "social", "km": "ហត់នឿយ / អស់កម្លាំង", "en": "Exhausted / Tired" }
+  ]
+}

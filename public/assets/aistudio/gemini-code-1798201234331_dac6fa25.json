@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "string",
+  "category": "romance | competition | commercial",
+  "subject": {
+    "description": "age, build, wardrobe, authentic skin texture",
+    "target_object_or_person": "what the urge is aimed at"
+  },
+  "emotion_and_urge": {
+    "core_emotion": "string",
+    "action_urge": "the specific thing they want to do next",
+    "micro_expression": "eyes, brows, mouth, breathing cue",
+    "anticipation_cue": "pre-contact / pre-motion signal"
+  },
+  "body_mechanics": {
+    "posture": "torso angle, weight shift, center of gravity",
+    "hands_and_arms": "exact finger/arm readiness",
+    "motion_pacing": "slow deliberate | micro-movement | explosive coil"
+  },
+  "cinematography": {
+    "shot_type": "close-up | medium | tracking",
+    "camera_movement": "static | handheld | push-in | whip",
+    "lighting": "natural directional | golden hour | rim light",
+    "realism_guardrails": [
+      "unretouched skin",
+      "natural pores",
+      "no plastic smoothing"
+    ]
+  },
+  "negative_prompt": "posed smile, stiff mannequin, telepathic eye contact, CGI gloss",
+  "compiled_prompt": "auto-assembled string from fields above"
+}

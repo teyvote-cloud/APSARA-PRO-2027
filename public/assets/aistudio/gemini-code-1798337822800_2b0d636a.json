@@ -1,0 +1,60 @@
+{
+  "project_title": "Khmer Orthography & Syllables 3D Kids Series",
+  "target_audience": "Kids (Ages 6-12)",
+  "language": "km",
+  "aspect_ratios": ["16:9", "9:16"],
+  "camera_style": "locked_off_or_gentle_3d_showcase",
+  "modules": [
+    {
+      "id": "m1_structure",
+      "title": "ផ្នែកធំៗនៃអក្សរខ្មែរ",
+      "narration_km": "អក្សរខ្មែរមាន ៣ ផ្នែកធំៗ គឺ ព្យញ្ជនៈ ៣៣ តួ ស្រៈ និងវណ្ណយុត្ត ព្រមទាំងមានជើងព្យញ្ជនៈសម្រាប់ផ្សំ។",
+      "visual_prompt_3d": "Cute 3D Pixar-style floating blocks in an Angkor-inspired classroom showing ព្យញ្ជនៈ, ស្រៈ, and វណ្ណយុត្ត with warm golden lighting."
+    },
+    {
+      "id": "m2_vowels",
+      "title": "ស្រៈនិស្ស័យ និងស្រៈពេញតួ",
+      "narration_km": "ស្រៈនិស្ស័យត្រូវផ្សំជាមួយព្យញ្ជនៈដើម ដូចជា កា និង គា រីឯស្រៈពេញតួអាចឈរតែឯងបាន ដូចជា ឥ ឧ ឪ និង ឱ។",
+      "examples": [
+        { "word": "កា", "group": "អ" },
+        { "word": "គា", "group": "អ៊" },
+        { "word": "ឪពុក", "type": "full_vowel" },
+        { "word": "ឱកាស", "type": "full_vowel" }
+      ]
+    },
+    {
+      "id": "m3_legs_syllables",
+      "title": "ការផ្សំជើងព្យញ្ជនៈ និងបំបែកព្យាង្គ",
+      "drills": [
+        { "word": "ស្ពាន", "syllables": ["ស្ពាន"], "breakdown": "ស + ជើង ព + ា + ន" },
+        { "word": "ប្រាសាទ", "syllables": ["ប្រា", "សាទ"], "breakdown": "ប+ជើង រ+ា | ស+ា+ទ" },
+        { "word": "គ្រូពេទ្យ", "syllables": ["គ្រូ", "ពេទ្យ"], "breakdown": "គ+ជើង រ+ូ | ព+េ+ទ្យ" },
+        { "word": "ព្រះអាទិត្យ", "syllables": ["ព្រះ", "អា", "ទិត្យ"], "breakdown": "ព+ជើង រ+ះ | អ+ា | ទ+ិ+ត្យ" }
+      ]
+    },
+    {
+      "id": "m4_orthography_advanced",
+      "title": "ទណ្ឌឃាដ និងតួប្រកបស្មុគស្មាញ",
+      "drills": [
+        { "word": "កេរ្តិ៍ឈ្មោះ", "note": "ប្រកប រ + ជើង ត + ទណ្ឌឃាដ" },
+        { "word": "វប្បធម៌", "note": "ទណ្ឌឃាដលើ ម អាន ធ័រ" },
+        { "word": "អភិវឌ្ឍន៍", "note": "ទណ្ឌឃាដលើ ន បំបាំងសំឡេងចុង" },
+        { "word": "ប្រវត្តិសាស្ត្រ", "note": "ចង្កោម ស្ត្រ នៅចុងពាក្យ" }
+      ]
+    }
+  ],
+  "quiz_questions": [
+    {
+      "q": "ពាក្យ «អភិវឌ្ឍន៍» មានទណ្ឌឃាដលើតួណា?",
+      "answer": "លើ «ន» ដើម្បីបំបាំងសំឡេងតួចុងក្រោយ"
+    },
+    {
+      "q": "ពាក្យ «ឧទ្យាន» បំបែកព្យាង្គយ៉ាងដូចម្តេច?",
+      "answer": "ឧ + ទ្យាន"
+    },
+    {
+      "q": "ពាក្យ «ក្ដីសង្ឃឹម» ព្យាង្គទី១ ផ្សំពីអ្វី?",
+      "answer": "ក + ជើង ដ + ស្រៈ ៃ"
+    }
+  ]
+}

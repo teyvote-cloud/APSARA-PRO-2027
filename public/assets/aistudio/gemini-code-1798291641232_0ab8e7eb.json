@@ -1,0 +1,44 @@
+{
+  "round_id": 1,
+  "scene_lock": {
+    "aspect_ratio": "16:9",
+    "left_character": "A",
+    "right_character": "B",
+    "camera_rule": "180_degree_rule"
+  },
+  "speaker_a": {
+    "character_id": "A",
+    "screen_side": "LEFT",
+    "role_profile": "youth_young_adult",
+    "dialogue_action": "asking",
+    "micro_cues": {
+      "eye_line": "direct_eye_contact",
+      "facial_action": "raising_eyebrows",
+      "breathing": "shallow_inhale_before_speaking",
+      "head_motion": "tilting_head",
+      "hand_gesture": "expressive_fast_hand_gestures",
+      "posture": "leaning_forward",
+      "everyday_action": "none"
+    }
+  },
+  "speaker_b": {
+    "character_id": "B",
+    "screen_side": "RIGHT",
+    "role_profile": "elderly_senior",
+    "dialogue_action": "answering",
+    "micro_cues": {
+      "eye_line": "warm_soft_eyes_crow_feet",
+      "facial_action": "pressing_lips",
+      "breathing": "deep_reflective_breath_before_story",
+      "head_motion": "slow_wise_nodding_slight_tilt",
+      "hand_gesture": "resting_hand_on_knee_or_cane",
+      "posture": "sitting_upright",
+      "everyday_action": "none"
+    }
+  },
+  "turn_handoff": {
+    "intent_a_to_b": "question",
+    "dialogue_action": "answering",
+    "resolution_state": "aligned"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "storyboard_id": "kh_village_chapey_01",
+  "version": "1.0",
+  "pipeline": {
+    "aspect_ratio": "16:9",
+    "resolution": "1080p",
+    "fps": 30,
+    "output_format": "mp4",
+    "auto_loop": true,
+    "auto_download": true,
+    "filename_pattern": "{storyboard_id}_{shot_id}_s{shot_index:02d}.{output_format}"
+  },
+  "characters": {
+    "ta_sok": "Cambodian man, 68, thin weathered build, traditional cotton vest, chapey dang veng",
+    "ming_sokha": "Cambodian woman, 52, warm expression, traditional blouse, dessert ladle",
+    "veasna": "Cambodian man, 24, casual shirt, canvas tote, DSLR camera, notebook"
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "shot_id": "porch_arrival",
+      "duration_sec": 6,
+      "camera_movement": "slow push-in",
+      "transition_out": "cut",
+      "dialogue_ref": "Scene 1 - វាសនា & មីងសុខា",
+      "audio_cue": "ambient_breeze_palm_sugar_footsteps",
+      "compiled_prompt": "Medium candid shot at a rustic Cambodian wooden stilt house entrance, aunt in her 50s in a dark traditional blouse scooping banana dessert in coconut milk with a ladle, young man in his 20s wearing a canvas shoulder bag and holding a DSLR camera approaching with a warm smile, late afternoon golden light, unretouched skin, 35mm documentary realism."
+    },
+    {
+      "shot_index": 2,
+      "shot_id": "porch_talk",
+      "duration_sec": 6,
+      "camera_movement": "subtle push-in",
+      "transition_out": "cross_dissolve_0.5s",
+      "dialogue_ref": "Scene 1 - ការរំលឹកពីផ្ទះចាស់",
+      "audio_cue": "soft_village_ambience",
+      "compiled_prompt": "Two-shot at a low wooden porch, young man leaning forward gesturing naturally while speaking about old village houses near the temple, aunt listening with a gentle sympathetic nod and resting hands on a tray, warm natural side light, subtle camera push-in."
+    },
+    {
+      "shot_index": 3,
+      "shot_id": "mango_tree_chapey",
+      "duration_sec": 7,
+      "camera_movement": "locked static with micro-breath",
+      "transition_out": "cut",
+      "dialogue_ref": "Scene 2 - តាសុខ",
+      "audio_cue": "chapey_dang_veng_pluck_distant_cattle",
+      "compiled_prompt": "Medium close-up under a massive mango tree, Cambodian grandfather in his late 60s with silver-gray hair and traditional cotton vest sitting on a bamboo bed, carefully wiping a long-necked chapey dang veng lute with a cloth, soft evening shadows, authentic skin texture."
+    },
+    {
+      "shot_index": 4,
+      "shot_id": "tea_and_heart",
+      "duration_sec": 6,
+      "camera_movement": "gentle handheld",
+      "transition_out": "cross_dissolve_0.5s",
+      "dialogue_ref": "Scene 2 - បេះដូងរបស់ភូមិ",
+      "audio_cue": "chapey_motif_ceramic_teapot",
+      "compiled_prompt": "Candid three-shot in the yard, grandfather plucking a brief melodic phrase with a slight smile, young man holding an open notebook with eyes locked on him, aunt setting a steaming ceramic teapot on a bamboo table, warm amber sunset glow, handheld realism."
+    },
+    {
+      "shot_index": 5,
+      "shot_id": "twilight_closing",
+      "duration_sec": 7,
+      "camera_movement": "slow pull-back",
+      "transition_out": "fade_to_black_1.0s",
+      "dialogue_ref": "Scene 3 - ត្រឡប់ចូលផ្ទះ",
+      "audio_cue": "warm_bulb_hum_evening_insects",
+      "compiled_prompt": "Wide-to-medium twilight shot along a rural Cambodian fence, warm yellow bulbs switching on one by one, young man closing his notebook with a calm grateful expression as elders stand beside him, gentle camera pull-back fading into dusk."
+    }
+  ],
+  "negative_prompt": "posed smile, stiff mannequin, plastic skin, extra fingers, text overlays, watermark, CGI gloss"
+}

@@ -1,0 +1,126 @@
+{
+  "storyboard_id": "daily_life_01_16x9",
+  "version": "1.0",
+  "pipeline": {
+    "aspect_ratio": "16:9",
+    "output_format": "mp4",
+    "resolution": "1080p",
+    "fps": 30,
+    "auto_loop": true,
+    "auto_download": true,
+    "filename_pattern": "{storyboard_id}_s{shot_index:02d}_{id}.{output_format}"
+  },
+  "character_lock": {
+    "character_id": "char_cn_f_01",
+    "seed": 20261225,
+    "identity": "Chinese woman in her late 20s, natural dark hair, consistent eye shape, nose bridge, and jawline",
+    "wardrobe_base": "casual cream linen shirt, minimal jade pendant, natural indoor/outdoor fabric creases",
+    "realism_guardrails": [
+      "unretouched skin",
+      "natural pores",
+      "candid documentary realism",
+      "no plastic smoothing"
+    ]
+  },
+  "shots": [
+    {
+      "shot_index": 1,
+      "id": "morning_wake",
+      "time_of_day": "06:30",
+      "duration_sec": 6,
+      "urge": "stretch out fatigue and greet the morning",
+      "camera": {
+        "shot_type": "medium",
+        "movement": "slow push-in",
+        "lighting": "warm golden morning rays through sheer curtains"
+      },
+      "transition_out": "cross_dissolve_0.5s",
+      "compiled_prompt": "Medium shot of a Chinese woman in her late 20s with natural dark hair and cream linen shirt waking up slowly on the edge of a sunlit bed, stretching arms overhead with eyes squinting against warm golden morning rays through sheer curtains, slow push-in, unretouched skin, natural pores, 35mm film grain."
+    },
+    {
+      "shot_index": 2,
+      "id": "breakfast_coffee",
+      "time_of_day": "07:30",
+      "duration_sec": 5,
+      "urge": "inhale warmth and ground energy before work",
+      "camera": {
+        "shot_type": "close-up",
+        "movement": "static with micro-breath",
+        "lighting": "soft natural kitchen window side light"
+      },
+      "transition_out": "cut",
+      "compiled_prompt": "Close-up candid shot of a Chinese woman in her late 20s wrapping both hands around a steaming ceramic mug at a wooden table, leaning in slightly with a soft relaxed exhale, curling steam, shallow depth of field, natural pores, candid documentary realism."
+    },
+    {
+      "shot_index": 3,
+      "id": "deep_work",
+      "time_of_day": "09:30",
+      "duration_sec": 7,
+      "urge": "stay locked into an analytical task",
+      "camera": {
+        "shot_type": "over-the-shoulder medium",
+        "movement": "locked static",
+        "lighting": "crisp daylight desk lamp and ambient room light"
+      },
+      "transition_out": "cut",
+      "compiled_prompt": "Over-the-shoulder medium shot of a Chinese woman in her late 20s focused at a desk with a laptop and open notebook, brow slightly furrowed, hand moving steadily as she annotates notes, authentic fabric creases, unretouched skin."
+    },
+    {
+      "shot_index": 4,
+      "id": "midday_break",
+      "time_of_day": "12:45",
+      "duration_sec": 5,
+      "urge": "release mental tension in fresh air",
+      "camera": {
+        "shot_type": "medium_wide",
+        "movement": "subtle handheld",
+        "lighting": "dappled midday sunlight through trees"
+      },
+      "transition_out": "cross_dissolve_0.5s",
+      "compiled_prompt": "Medium wide candid shot of a Chinese woman in her late 20s stepping into a breezy courtyard, shoulders dropping in relief as she tilts her face briefly toward the sun and exhales, subtle handheld motion, natural pores."
+    },
+    {
+      "shot_index": 5,
+      "id": "commute_home",
+      "time_of_day": "17:45",
+      "duration_sec": 6,
+      "urge": "transition out of work mode at an unhurried pace",
+      "camera": {
+        "shot_type": "tracking_rear",
+        "movement": "smooth gimbal follow",
+        "lighting": "warm amber sunset street glow"
+      },
+      "transition_out": "cut",
+      "compiled_prompt": "Tracking shot from behind following a Chinese woman in her late 20s carrying a canvas tote along a sunset-lit sidewalk, unhurried stride, warm amber evening rim light, candid documentary realism, 35mm film grain."
+    },
+    {
+      "shot_index": 6,
+      "id": "evening_cooking",
+      "time_of_day": "18:45",
+      "duration_sec": 6,
+      "urge": "check flavor and enjoy a quiet domestic rhythm",
+      "camera": {
+        "shot_type": "medium",
+        "movement": "gentle arc",
+        "lighting": "cozy warm kitchen practicals"
+      },
+      "transition_out": "cut",
+      "compiled_prompt": "Medium shot in a warm cozy kitchen, a Chinese woman in her late 20s stirring a simmering pan and pausing with a faint satisfied smile, rising steam, gentle camera arc, unretouched skin, natural pores."
+    },
+    {
+      "shot_index": 7,
+      "id": "night_wind_down",
+      "time_of_day": "22:15",
+      "duration_sec": 6,
+      "urge": "shut down sensory input and sleep",
+      "camera": {
+        "shot_type": "close-up",
+        "movement": "slow pull-back",
+        "lighting": "low-key bedside lamp fading to moonlight"
+      },
+      "transition_out": "fade_to_black_1.0s",
+      "compiled_prompt": "Close-up low-key shot of a Chinese woman in her late 20s setting a book on a nightstand, reaching to switch off a warm bedside lamp, head settling into the pillow with a quiet exhale, slow pull-back fading to dim blue moonlight."
+    }
+  ],
+  "negative_prompt": "posed smile, stiff mannequin, CGI gloss, extra fingers, text overlays, watermark, beauty filter"
+}

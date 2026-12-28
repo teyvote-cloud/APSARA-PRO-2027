@@ -1,0 +1,1 @@
+Parse this Khmer/English site prompt into JSON zones (house, yard, road, fence, gate, ornamental garden, vegetable garden, fruit trees, construction tools, utilities). Infer missing realistic sub-items, assign front/side/back/perimeter placement, and generate one cohesive 16:9 3D scene prompt without overlapping objects. Input: "{{USER_PROMPT}}"

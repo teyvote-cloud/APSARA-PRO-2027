@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "comp_01_coiled_launch",
+  "category": "competition",
+  "subject": {
+    "description": "sprinter or athlete in mid-20s, sweat sheen, chalked hands, focused grit",
+    "target_object_or_person": "starting line / opponent's lane"
+  },
+  "emotion_and_urge": {
+    "core_emotion": "contained fury and total lock-in",
+    "action_urge": "wants to explode forward the instant the signal drops",
+    "micro_expression": "jaw clenched, brow pulled low, tunnel-vision gaze",
+    "anticipation_cue": "micro-twitch in calf and shoulder muscles, nostrils slightly flared"
+  },
+  "body_mechanics": {
+    "posture": "low coiled crouch, weight loaded onto balls of feet and fingertips",
+    "hands_and_arms": "opposite arm cocked back, knuckles tense against track",
+    "motion_pacing": "micro-vibration before explosive launch"
+  },
+  "cinematography": {
+    "shot_type": "low-angle medium close-up",
+    "camera_movement": "slight handheld tension, rapid whip-pan readiness",
+    "lighting": "harsh stadium overhead + crisp rim light on sweat",
+    "realism_guardrails": [
+      "real sweat droplets",
+      "tendon tension",
+      "no motion-blur smear on face"
+    ]
+  },
+  "negative_prompt": "relaxed grin, floating posture, CGI armor sheen",
+  "compiled_prompt": "Low-angle medium close-up of an athlete in mid-20s coiled at the starting line, sweat sheen and real skin texture, jaw clenched, tunnel-vision gaze locked ahead, weight loaded onto fingertips and balls of feet with a subtle pre-launch muscle tension, harsh stadium rim light, handheld documentary realism."
+}

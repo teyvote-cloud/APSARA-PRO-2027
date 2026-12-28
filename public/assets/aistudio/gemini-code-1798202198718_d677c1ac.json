@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "rom_01_hesitant_reach",
+  "category": "romance",
+  "subject": {
+    "description": "woman in late 20s, knit cardigan, natural flyaway hair, unretouched skin",
+    "target_object_or_person": "partner's resting hand across a cafe table"
+  },
+  "emotion_and_urge": {
+    "core_emotion": "tender longing mixed with shyness",
+    "action_urge": "wants to close the distance and hold their hand",
+    "micro_expression": "softly parted lips, glistening eyes flicking from hand to face",
+    "anticipation_cue": "slow intake of breath, index finger hovering 2cm above knuckles"
+  },
+  "body_mechanics": {
+    "posture": "leaning gently across table, shoulders relaxed and uncrossed",
+    "hands_and_arms": "palm slightly curved inward, forearm anchored on wood",
+    "motion_pacing": "slow deliberate, subtle chest rise"
+  },
+  "cinematography": {
+    "shot_type": "tight two-shot / over-shoulder insert",
+    "camera_movement": "very slow push-in",
+    "lighting": "late afternoon window light, warm bokeh",
+    "realism_guardrails": [
+      "natural pores",
+      "authentic fabric creases",
+      "no melodramatic overacting"
+    ]
+  },
+  "negative_prompt": "staged embrace, glossy airbrushed skin, rigid arms",
+  "compiled_prompt": "Tight candid two-shot, woman in late 20s wearing a knit cardigan leaning gently across a cafe table, eyes flicking from her partner's hand to their face with softly parted lips, slow intake of breath, palm curved inward with fingers hovering just above their knuckles before contact, slow push-in, warm late afternoon window light, unretouched skin, 35mm film grain."
+}

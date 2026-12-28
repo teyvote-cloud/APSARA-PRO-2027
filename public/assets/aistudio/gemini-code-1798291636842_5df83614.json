@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TwoCharacterDialogueRoundEnum",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["round_id", "scene_lock", "speaker_a", "speaker_b", "turn_handoff"],
+  "properties": {
+    "round_id": { "type": "integer", "minimum": 1 },
+    "scene_lock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["aspect_ratio", "left_character", "right_character", "camera_rule"],
+      "properties": {
+        "aspect_ratio": { "type": "string", "const": "16:9" },
+        "left_character": { "type": "string", "const": "A" },
+        "right_character": { "type": "string", "const": "B" },
+        "camera_rule": { "type": "string", "const": "180_degree_rule" }
+      }
+    },
+    "speaker_a": { "$ref": "#/$defs/CharacterTurnEnum" },
+    "speaker_b": { "$ref": "#/$defs/CharacterTurnEnum" },
+    "turn_handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["intent_a_to_b", "dialogue_action", "resolution_state"],
+      "properties": {
+        "intent_a_to_b": {
+          "type": "string",
+          "enum": ["question", "challenge", "confession", "interruption", "reassurance", "closure"]
+        },
+        "dialogue_action": { "$ref": "#/$defs/DialogueActionEnum" },
+        "resolution_state": {
+          "type": "string",
+          "enum": ["escalating", "de_escalating", "aligned", "unresolved", "ruptured"]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "AgeCultureProfileEnum": {
+      "type": "string",
+      "enum": [
+        "khmer_cultural",
+        "youth_young_adult",
+        "middle_aged_adult",
+        "elderly_senior"
+      ]
+    },
+    "DialogueActionEnum": {
+      "type": "string",
+      "enum": [
+        "asking",
+        "answering",
+        "interrupting",
+        "active_listening",
+        "pausing_to_think",
+        "hesitating",
+        "clarifying",
+        "arguing",
+        "comforting",
+        "confessing",
+        "hiding_or_evading",
+        "agreeing"
+      ]
+    },
+    "EyeLineActionEnum": {
+      "type": "string",
+      "enum": [
+        "direct_eye_contact",
+        "averting_gaze",
+        "looking_down",
+        "rapid_blinking",
+        "slow_blink",
+        "staring",
+        "polite_lowered_gaze_for_elders",
+        "warm_soft_eyes_crow_feet",
+        "slight_squint_looking_closely",
+        "steady_composed_eye_contact"
+      ]
+    },
+    "FacialActionEnum": {
+      "type": "string",
+      "enum": [
+        "furrowing_brows",
+        "raising_eyebrows",
+        "lip_biting",
+        "pressing_lips",
+        "smirking_half_smile",
+        "swallowing",
+        "soft_shy_smile_covering_mouth",
+        "playful_smirk_eye_roll"
+      ]
+    },
+    "BreathingActionEnum": {
+      "type": "string",
+      "enum": [
+        "sighing",
+        "deep_inhale",
+        "controlled_quiet_sigh",
+        "deep_reflective_breath_before_story",
+        "shallow_inhale_before_speaking",
+        "quiet_exhale_dropping_tension"
+      ]
+    },
+    "HeadMotionEnum": {
+      "type": "string",
+      "enum": [
+        "nodding",
+        "shaking_head",
+        "tilting_head",
+        "tilting_head_back",
+        "bowing_head",
+        "turning_head_to_look",
+        "snapping_head_back",
+        "quick_head_turn",
+        "slow_wise_nodding_slight_tilt",
+        "leaning_head_forward_to_listen"
+      ]
+    },
+    "HandGestureEnum": {
+      "type": "string",
+      "enum": [
+        "pointing",
+        "raising_palm",
+        "waving",
+        "clenching_fists",
+        "stroking_chin",
+        "running_hand_through_hair",
+        "rubbing_fingers",
+        "tapping_fingers",
+        "crossing_arms",
+        "covering_face",
+        "handing_over_or_receiving",
+        "sampeah_chest_peers",
+        "sampeah_chin_mouth_bow_elders",
+        "sampeah_forehead_monk_royalty",
+        "handing_receiving_both_hands_polite",
+        "expressive_fast_hand_gestures",
+        "fist_bump_or_high_five",
+        "pulling_out_one_earbud",
+        "measured_calm_hand_gestures",
+        "rubbing_temple_or_chin",
+        "setting_down_cup_firmly",
+        "gentle_pat_shoulder_or_arm",
+        "resting_hand_on_knee_or_cane"
+      ]
+    },
+    "PostureActionEnum": {
+      "type": "string",
+      "enum": [
+        "sitting_upright",
+        "leaning_back",
+        "leaning_forward",
+        "standing_firmly",
+        "pacing",
+        "stopping_abruptly",
+        "dropping_shoulders",
+        "shrugging",
+        "turning_away",
+        "sitting_down",
+        "standing_up",
+        "hugging",
+        "walking_slightly_bowed_past_elders",
+        "khmer_seated_legs_tucked",
+        "slouching_leaning_elbow",
+        "laughing_freely_leaning_back",
+        "upright_grounded_posture",
+        "slow_steady_steps"
+      ]
+    },
+    "EverydayActionEnum": {
+      "type": "string",
+      "enum": [
+        "none",
+        "sipping",
+        "eating",
+        "opening_closing_door",
+        "checking_phone",
+        "writing_typing",
+        "reading",
+        "folding_clothes",
+        "looking_in_mirror",
+        "adjusting_outfit",
+        "glancing_phone_while_talking"
+      ]
+    },
+    "CharacterTurnEnum": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "character_id",
+        "screen_side",
+        "role_profile",
+        "dialogue_action",
+        "micro_cues"
+      ],
+      "properties": {
+        "character_id": { "type": "string", "enum": ["A", "B"] },
+        "screen_side": { "type": "string", "enum": ["LEFT", "RIGHT"] },
+        "role_profile": { "$ref": "#/$defs/AgeCultureProfileEnum" },
+        "dialogue_action": { "$ref": "#/$defs/DialogueActionEnum" },
+        "micro_cues": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "eye_line",
+            "facial_action",
+            "breathing",
+            "head_motion",
+            "hand_gesture",
+            "posture",
+            "everyday_action"
+          ],
+          "properties": {
+            "eye_line": { "$ref": "#/$defs/EyeLineActionEnum" },
+            "facial_action": { "$ref": "#/$defs/FacialActionEnum" },
+            "breathing": { "$ref": "#/$defs/BreathingActionEnum" },
+            "head_motion": { "$ref": "#/$defs/HeadMotionEnum" },
+            "hand_gesture": { "$ref": "#/$defs/HandGestureEnum" },
+            "posture": { "$ref": "#/$defs/PostureActionEnum" },
+            "everyday_action": { "$ref": "#/$defs/EverydayActionEnum" }
+          }
+        }
+      }
+    }
+  }
+}
